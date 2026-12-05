@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.pytest_tmp/
+build/
+dist/
+
+# 运行产物
+logs/
+
+# 系统与编辑器
+.DS_Store
+.env
+.env.*
+.vscode/
+.idea/
+
+# 本地私有文档与个人记录
+MVP_HANDOFF.md
+reports/playing_style_analysis.md
